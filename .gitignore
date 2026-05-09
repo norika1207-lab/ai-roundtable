@@ -1,0 +1,21 @@
+# Local / temporary deployment patches
+patch_*.py
+
+# Secrets and local databases
+*.env
+.env*
+!.env.example
+secrets.*
+*.sqlite
+*.sqlite3
+*.db
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Logs and generated files
+*.log
+dist/
+build/
+node_modules/
