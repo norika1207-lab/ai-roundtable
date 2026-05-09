@@ -2,6 +2,8 @@
 
 A private multi-model AI discussion interface where several LLMs reason over the same question together.
 
+![AI Roundtable preview](assets/ai-roundtable-preview.png)
+
 This is not a normal multi-chat UI. The goal is to create a small personal AI council:
 
 - Multiple models see the same question.
