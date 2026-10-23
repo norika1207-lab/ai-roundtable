@@ -114,3 +114,7 @@ This repository intentionally excludes deployment patch files, secrets, database
 ## License
 
 MIT
+
+---
+
+Author: Norika Oda (織田紀香) · https://norika.tw
